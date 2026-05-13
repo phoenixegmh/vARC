@@ -75,8 +75,7 @@ No installer required. vARC is fully portable.
 
 ### Connecting to a Server
 
-1. Enter the **server address** and **password** provided by your server operator
-2. Enter your **callsign** (up to 10 alphanumeric characters)
+1. Enter your **callsign** (up to 10 alphanumeric characters)
 3. Set your **frequency** on Radio 1 or Radio 2
 4. Click **CONNECT**
 
@@ -105,22 +104,6 @@ Each radio has an independent volume control (0–11):
 
 ---
 
-## For Server Operators
-
-vARC.Server is a .NET 8 Worker Service designed for Linux deployment. It has been tested on Ubuntu 24.04.
-
-See the [Server Setup Guide](docs/server-setup.md) for full deployment instructions including Hetzner Cloud setup, systemd service configuration, firewall rules, and admin controls.
-
-Key server features:
-- Password-protected access
-- Separate admin password for kick/ban controls
-- Hardware ID ban system (persists across reconnects and callsign changes)
-- Connection rate limiting and per-IP connection caps
-- Live ban management (edit `banned.json` — no restart required)
-- Auto-restart via systemd on crash or reboot
-
----
-
 ## Roadmap
 
 ### Near Term
@@ -143,7 +126,6 @@ Key server features:
 ## Known Limitations
 
 - Terrain masking is currently disabled pending API reliability verification. Range is pure line-of-sight.
-- vARC requires a network connection to a vARC server. There is no offline mode.
 - The busy tone (heard when trying to transmit on an occupied channel) will be replaced with a more authentic sound in a future update.
 
 ---
