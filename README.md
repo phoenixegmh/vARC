@@ -52,6 +52,7 @@ vARC is intended for use in military aviation simulation communities, squadron e
 | Auto-update via GitHub Releases | ✅ Live |
 | Channel presets | 🔜 Planned |
 | Mini window (MSFS overlay) | 🔜 Planned |
+| MSFS 2024 in-game panels | 🔜 Planned |
 | Encryption simulation (KY-100) | 🔜 Planned |
 | Guard frequency (243.0 MHz) | 🔜 Planned |
 
@@ -68,14 +69,19 @@ vARC is intended for use in military aviation simulation communities, squadron e
 ### Installation
 
 1. Download the latest release from the [Releases](../../releases) page
-2. Extract the ZIP to a folder of your choice (e.g. `C:\vARC\`)
+2. Extract the ZIP to a folder you can write to (e.g. `C:\vARC\`) — not `Program Files`, so auto-update can replace files
 3. Run `vARC.Client.exe`
 
-No installer required. vARC is fully portable.
+No installer required. vARC is fully portable and updates itself (**CHECK UPDATES** in the app).
+
+> Coming from v1.0.0.13 or earlier? Download the latest version by hand once — updates are automatic from v1.0.0.16 onwards.
+
+📖 **[User Manual](docs/USER_MANUAL.md)** · ❓ **[FAQ](docs/FAQ.md)** · 📝 **[Changelog](CHANGELOG.md)**
 
 ### Connecting to a Server
 
 1. Enter your **callsign** (up to 10 alphanumeric characters)
+2. Enter the **server password**, if your organisation uses one
 3. Set your **frequency** on Radio 1 or Radio 2
 4. Click **CONNECT**
 
@@ -88,25 +94,28 @@ vARC will read your position automatically from MSFS via SimConnect. If MSFS is 
 3. Press the key or joystick button you want to use
 4. Click **SAVE**
 
-Keyboard, mouse buttons, and all joystick/HOTAS buttons are supported.
+Keyboard keys (including Ctrl/Shift/Alt) and joystick/HOTAS buttons are supported.
 
 ---
 
 ## Volume Control
 
-Each radio has an independent volume control (0–11):
+Each radio has an independent volume control (0–11), 3 dB per step:
 
 | Step | Level |
 |---|---|
 | 0 | Muted |
-| 6 | Default (recommended starting point) |
-| 11 | Maximum boost |
+| 6 | Normal (default) |
+| 11 | +15 dB |
+
+Every speaker's level is evened out automatically. If vARC is hard to hear over the sim or Discord, set *Control Panel → Sound → Communications* to **Do nothing** — see the [FAQ](docs/FAQ.md).
 
 ---
 
 ## Roadmap
 
 ### Near Term
+- **MSFS 2024 In-Game Panels** — full radio stack and mini panel inside the sim
 - **Channel Presets** — save and recall up to 10 named frequencies per radio
 - **Mini Window** — compact always-on-top overlay for use in full-screen MSFS
 - **Busy Tone Improvement** — more authentic blocked-channel audio
@@ -127,6 +136,7 @@ Each radio has an independent volume control (0–11):
 
 - Terrain masking is currently disabled pending API reliability verification. Range is pure line-of-sight.
 - The busy tone (heard when trying to transmit on an occupied channel) will be replaced with a more authentic sound in a future update.
+- vARC keeps your microphone open while connected (so the first word isn't clipped), so Windows shows "microphone in use". Audio is only sent while PTT is held.
 
 ---
 
