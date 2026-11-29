@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in vARC isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please check the [FAQ](https://github.com/phoenixegmh/vARC/blob/main/docs/FAQ.md) first — many audio and PTT problems are covered there.
+  - type: input
+    id: version
+    attributes:
+      label: vARC version
+      description: Shown in the vARC title bar, e.g. 1.0.0.16
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Audio (hearing others / volume)
+        - Transmitting / PTT
+        - Connecting / disconnecting
+        - Simulator position / aircraft detection
+        - Radios (bands, channels, guard, encryption)
+        - Crew stations / intercom / Q-link
+        - Mini window / MSFS 2024 in-game panels
+        - Updating
+        - Settings
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: sim
+    attributes:
+      label: Simulator
+      options:
+        - MSFS 2024
+        - MSFS 2020
+        - Prepar3D
+        - X-Plane 11/12
+        - None (manual position)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you expected, what happened instead, and how often.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect as ...
+        2. Tune Radio 1 to ...
+        3. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: For update problems, paste the contents of UPDATE LOG. For PTT problems, include your joystick/HOTAS model.
+      render: text

@@ -1,0 +1,69 @@
+# Changelog
+
+All notable changes to the vARC client. Server changes that affect users are noted too.
+
+## [1.1.0.24] — 2026-11
+
+A major update: everything since 1.0.0.16. **The server now requires 1.1.0.24**, so older versions are asked to update.
+
+### Aircraft and radios
+- **Aircraft profiles.** vARC detects your aircraft in MSFS / P3D and gives you its radio fit (1–6 radios). There's a picker to choose by hand. Profiles so far: KC-135Q, KC-135R, SR-71, RQ-4, U-2S, Typhoon, A400M, A330 MRTT, F-35, E-3, E-7, two ground stations, and Generic. Each aircraft keeps its own settings.
+- **New bands:** HF (skip zone and long range), SATCOM (70°S–70°N, satellite delay) and VHF-FM (30–88 MHz, capture effect), alongside UHF.
+- **Terrain masking.** Hills and mountains block or degrade line of sight (Copernicus GLO-90 data).
+- **Simplex by area.** A busy frequency only blocks stations that could hear it. Optionally a server can let transmissions "step on" each other, with a heterodyne squeal.
+
+### Radio features
+- **Channel sets.** Load a named channel plan from a file or a subscription URL; switch between MAN and CH.
+- **Guard (243.000).** Optional guard receiver (G) on UHF radios.
+- **Secure voice.** P/C and a six-position fill, KY-58 style. Wrong or missing keys hear garbled noise.
+- **Q-link (KC-135Q / SR-71).** EXT mode with mission code and address, A/A range, and a boom interphone while in contact.
+- **Crew stations.** Any aircraft can host crew: AWACS mission consoles, boom operator, RSO. Crew stations need no sim, and the whole crew shares an intercom.
+- **Ground stations / JTAC.** Manpack and vehicle profiles, typed LAT/LON or MGRS position, placed on the terrain with realistic short range.
+
+### Interface
+- **Mini window** (always on top) and **MSFS 2024 in-game panels** (EFB app and toolbar panel), with radio and intercom controls.
+- **PTT per radio slot**, plus an intercom PTT.
+- **Settings saved between sessions**, including every radio's state.
+- **Position required to transmit.**
+- **Server restarts are announced** and vARC reconnects automatically.
+
+## [1.0.0.16] — 2026-11
+
+Includes all changes from the unreleased builds 1.0.0.14 and 1.0.0.15.
+
+> **Updating from 1.0.0.13 or earlier:** download this version by hand once. Earlier versions can't update themselves. Updates are automatic from this version on.
+
+### Audio
+- **Louder, more consistent audio.** Each speaker's level is evened out automatically, so quiet microphones are no longer quiet for everyone.
+- **New volume steps.** Volume steps are now 3 dB each. Step 6 is normal and step 11 is +15 dB, and high steps get louder without distorting.
+- **Default volume fixed.** New and existing users now start at step 6; previously they started at the much quieter step 2. Mute (step 0) is now remembered.
+- **Effects follow volume.** Squelch, static and the busy tone now follow the radio's volume.
+- **Squelch tail fixed.** The squelch tail now plays at the end of each transmission.
+- **Background hiss fixed.** Hiss no longer builds up after reconnecting.
+
+### Connection
+- **Radio no longer "goes to sleep".** Previously, after a few idle minutes you stopped hearing others until you transmitted yourself. vARC now keeps the connection open.
+- **Simplex enforced by the server.** If someone is already transmitting on a frequency, your audio isn't sent and you hear the busy tone.
+- **Same-PC reconnects.** Reconnecting from the same PC after a dropout replaces your old connection instead of being refused.
+
+### Push-to-talk and microphone
+- **First word no longer clipped.** The microphone stays open while connected, so the start of a transmission isn't cut off.
+- **More reliable PTT.** Keyboard PTT no longer stops working after heavy system load.
+
+### Settings
+- **Devices remembered by name.** Audio devices are saved by name, so plugging in or removing a USB headset no longer switches devices.
+- **"Windows default" option** for microphone and speaker.
+
+### Updates
+- **Auto-update fixed.** Auto-update now works, using public GitHub releases.
+- **Downloads verified.** Updates are checked for corruption before installing.
+- **Automatic rollback.** If an update fails, the previous version is restored automatically.
+- **Updater updates itself.** The updater can now update itself.
+
+### Other
+- Sends one position update per simulator tick instead of four.
+- The client reports its real version to the server.
+
+## [1.0.0.13] and earlier
+
+Initial early-access releases: dual UHF radios, line-of-sight propagation, audio effects, keyboard and joystick PTT, SimConnect and X-Plane position, server admin controls.
