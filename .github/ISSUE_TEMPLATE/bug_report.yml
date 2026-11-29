@@ -21,7 +21,10 @@ body:
         - Audio (hearing others / volume)
         - Transmitting / PTT
         - Connecting / disconnecting
-        - Simulator position
+        - Simulator position / aircraft detection
+        - Radios (bands, channels, guard, encryption)
+        - Crew stations / intercom / Q-link
+        - Mini window / MSFS 2024 in-game panels
         - Updating
         - Settings
         - Other

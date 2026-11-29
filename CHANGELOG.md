@@ -2,6 +2,31 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.24] — 2026-11
+
+A major update: everything since 1.0.0.16. **The server now requires 1.1.0.24**, so older versions are asked to update.
+
+### Aircraft and radios
+- **Aircraft profiles.** vARC detects your aircraft in MSFS / P3D and gives you its radio fit (1–6 radios). There's a picker to choose by hand. Profiles so far: KC-135Q, KC-135R, SR-71, RQ-4, U-2S, Typhoon, A400M, A330 MRTT, F-35, E-3, E-7, two ground stations, and Generic. Each aircraft keeps its own settings.
+- **New bands:** HF (skip zone and long range), SATCOM (70°S–70°N, satellite delay) and VHF-FM (30–88 MHz, capture effect), alongside UHF.
+- **Terrain masking.** Hills and mountains block or degrade line of sight (Copernicus GLO-90 data).
+- **Simplex by area.** A busy frequency only blocks stations that could hear it. Optionally a server can let transmissions "step on" each other, with a heterodyne squeal.
+
+### Radio features
+- **Channel sets.** Load a named channel plan from a file or a subscription URL; switch between MAN and CH.
+- **Guard (243.000).** Optional guard receiver (G) on UHF radios.
+- **Secure voice.** P/C and a six-position fill, KY-58 style. Wrong or missing keys hear garbled noise.
+- **Q-link (KC-135Q / SR-71).** EXT mode with mission code and address, A/A range, and a boom interphone while in contact.
+- **Crew stations.** Any aircraft can host crew: AWACS mission consoles, boom operator, RSO. Crew stations need no sim, and the whole crew shares an intercom.
+- **Ground stations / JTAC.** Manpack and vehicle profiles, typed LAT/LON or MGRS position, placed on the terrain with realistic short range.
+
+### Interface
+- **Mini window** (always on top) and **MSFS 2024 in-game panels** (EFB app and toolbar panel), with radio and intercom controls.
+- **PTT per radio slot**, plus an intercom PTT.
+- **Settings saved between sessions**, including every radio's state.
+- **Position required to transmit.**
+- **Server restarts are announced** and vARC reconnects automatically.
+
 ## [1.0.0.16] — 2026-11
 
 Includes all changes from the unreleased builds 1.0.0.14 and 1.0.0.15.

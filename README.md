@@ -3,7 +3,7 @@
 # vARC
 ### virtual Airborne Radio Communications
 
-**Realistic military UHF radio simulation for Microsoft Flight Simulator**
+**Realistic military radio simulation for Microsoft Flight Simulator**
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/phoenixegmh)
 
@@ -23,15 +23,18 @@
 
 ## What is vARC?
 
-vARC simulates military UHF radio communications between MSFS pilots connected to a shared server. It models real-world radio behaviour including:
+vARC simulates military radio communications between flight-sim pilots, crews and ground units connected to a shared server. It models real-world radio behaviour:
 
-- **Line-of-sight propagation** — range is calculated from your actual altitude using the standard aviation radio horizon formula. Two aircraft at FL350 have a range of ~252nm. On the ground, ~20nm.
-- **Audio effects** — bandpass filtering, noise floor, squelch break/tail, and range-based static that increases as you approach the edge of coverage
-- **Simplex operation** — only one transmission on a frequency at a time
-- **Dual radio** — independent Radio 1 and Radio 2, each with its own frequency and PTT
-- **SimConnect integration** — your position is read directly from MSFS in real time
+- **Your aircraft's radio fit.** vARC detects the aircraft in MSFS / P3D and gives you its radios (1–6), for example KC-135, SR-71, U-2, RQ-4, Typhoon, A400M, A330 MRTT, F-35, E-3 and E-7.
+- **UHF, HF, SATCOM and VHF-FM.** Line of sight from both stations' heights, terrain masking from real elevation data, the HF skip zone, satellite coverage and delay, and the FM capture effect.
+- **Simplex.** A busy frequency gives a busy tone, but only to stations in earshot.
+- **Guard (243.000), channel sets and KY-58-style secure voice.**
+- **KC-135Q ↔ SR-71 Q-link**, with A/A range and a boom interphone.
+- **Crew stations** for AWACS mission crews, boom operators and RSOs, with a crew intercom.
+- **Ground stations / JTAC** with MGRS position entry.
+- **Mini window and MSFS 2024 in-game panels** (EFB app and toolbar).
 
-vARC is intended for use in military aviation simulation communities, squadron exercises, and multiplayer operations.
+vARC is intended for military aviation simulation communities, squadron exercises and multiplayer operations.
 
 > **FOR SIMULATION USE ONLY. vARC does not interface with real-world radio systems.**
 
@@ -41,20 +44,21 @@ vARC is intended for use in military aviation simulation communities, squadron e
 
 | Feature | Status |
 |---|---|
-| UHF radio simulation (225–400 MHz) | ✅ Live |
-| Line-of-sight propagation | ✅ Live |
-| Dual radio (Radio 1 + Radio 2) | ✅ Live |
-| Keyboard and joystick PTT | ✅ Live |
-| Audio effects chain | ✅ Live |
-| SimConnect (MSFS 2020 + 2024) | ✅ Live |
-| Multi-user server | ✅ Live |
-| Server admin (kick/ban) | ✅ Live |
+| UHF, HF, SATCOM and VHF-FM bands | ✅ Live |
+| Line-of-sight propagation and terrain masking | ✅ Live |
+| Aircraft radio profiles (1–6 radios, auto-detected) | ✅ Live |
+| Channel sets (file or subscription URL) | ✅ Live |
+| Guard receiver (243.000) | ✅ Live |
+| Secure voice (KY-58 style, 6-position fill) | ✅ Live |
+| Q-link, A/A range and boom interphone | ✅ Live |
+| Crew stations and crew intercom | ✅ Live |
+| Ground stations / JTAC (MGRS) | ✅ Live |
+| Mini window and MSFS 2024 in-game panels | ✅ Live |
+| Keyboard and joystick PTT per radio, intercom PTT | ✅ Live |
+| SimConnect (MSFS 2020 + 2024, P3D), X-Plane via XPUIPC | ✅ Live |
 | Auto-update via GitHub Releases | ✅ Live |
-| Channel presets | 🔜 Planned |
-| Mini window (MSFS overlay) | 🔜 Planned |
-| MSFS 2024 in-game panels | 🔜 Planned |
-| Encryption simulation (KY-100) | 🔜 Planned |
-| Guard frequency (243.0 MHz) | 🔜 Planned |
+| Have Quick / SINCGARS frequency hopping | 🔜 Planned |
+| X-Plane aircraft detection | 🔜 Planned |
 
 ---
 
@@ -68,13 +72,11 @@ vARC is intended for use in military aviation simulation communities, squadron e
 
 ### Installation
 
-1. Download the latest release from the [Releases](../../releases) page
-2. Extract the ZIP to a folder you can write to (e.g. `C:\vARC\`) — not `Program Files`, so auto-update can replace files
-3. Run `vARC.Client.exe`
+Download from the [Releases](../../releases) page, then either:
+- run **`vARC-Setup-<version>.exe`** (per-user install, no admin prompt), or
+- extract the **ZIP** to a folder you can write to (e.g. `C:\vARC\`, not `Program Files`) and run `vARC.Client.exe`.
 
-No installer required. vARC is fully portable and updates itself (**CHECK UPDATES** in the app).
-
-> Coming from v1.0.0.13 or earlier? Download the latest version by hand once — updates are automatic from v1.0.0.16 onwards.
+vARC updates itself (**CHECK UPDATES** in the app). For the MSFS 2024 in-game panels, copy the `varc-ingame-panels` folder into your Community folder (see the manual).
 
 📖 **[User Manual](docs/USER_MANUAL.md)** · ❓ **[FAQ](docs/FAQ.md)** · 📝 **[Changelog](CHANGELOG.md)**
 
@@ -82,15 +84,15 @@ No installer required. vARC is fully portable and updates itself (**CHECK UPDATE
 
 1. Enter your **callsign** (up to 10 alphanumeric characters)
 2. Enter the **server password**, if your organisation uses one
-3. Set your **frequency** on Radio 1 or Radio 2
-4. Click **CONNECT**
+3. Click **CONNECT**
+4. Check the **AIRCRAFT** bar shows your aircraft (or pick it), then set your frequencies
 
-vARC will read your position automatically from MSFS via SimConnect. If MSFS is not running, you can enter your position manually.
+vARC reads your position and aircraft from the sim. Without a sim, enter your position by hand; you need a position to transmit.
 
 ### PTT Binding
 
 1. Open **SETTINGS**
-2. Click **REBIND** next to Radio 1 or Radio 2 PTT
+2. Click **REBIND** next to a radio slot (RADIO 1–6) or BOOM INTERPHONE (intercom)
 3. Press the key or joystick button you want to use
 4. Click **SAVE**
 
@@ -114,28 +116,17 @@ Every speaker's level is evened out automatically. If vARC is hard to hear over 
 
 ## Roadmap
 
-### Near Term
-- **MSFS 2024 In-Game Panels** — full radio stack and mini panel inside the sim
-- **Channel Presets** — save and recall up to 10 named frequencies per radio
-- **Mini Window** — compact always-on-top overlay for use in full-screen MSFS
-- **Busy Tone Improvement** — more authentic blocked-channel audio
-
-### Medium Term
-- **Encryption Simulation** — KY-100 style. Transmissions only audible to clients sharing a matching key
-- **Guard Frequency** — 243.0 MHz always monitored in background
-- **Terrain Masking** — signal obstruction based on terrain elevation
-
-### Long Term
-- **HF / SATCOM Simulation** — extended range, different propagation characteristics
-- **Server Web Dashboard** — browser-based admin panel
-- **Regional Servers** — community-run server network with server browser
+- **Frequency hopping:** Have Quick II (UHF) and SINCGARS (FM)
+- **More aircraft profiles** and refined radio fits
+- **X-Plane aircraft detection**
 
 ---
 
 ## Known Limitations
 
-- Terrain masking is currently disabled pending API reliability verification. Range is pure line-of-sight.
-- The busy tone (heard when trying to transmit on an occupied channel) will be replaced with a more authentic sound in a future update.
+- VHF-AM (civil ATC) isn't simulated: use VATSIM for ATC.
+- Aircraft detection works in MSFS and P3D. In X-Plane, pick your aircraft in the AIRCRAFT picker.
+- Crew stations are lost if the server restarts; join again with the new code.
 - vARC keeps your microphone open while connected (so the first word isn't clipped), so Windows shows "microphone in use". Audio is only sent while PTT is held.
 
 ---
@@ -154,12 +145,14 @@ For bug reports and feature requests, please use [GitHub Issues](../../issues).
 
 - Audio encoding: [Concentus](https://github.com/lostromb/concentus) (Opus)
 - Audio I/O: [NAudio](https://github.com/naudio/NAudio)
+- Terrain: produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved
+- Status page map: [Leaflet](https://leafletjs.com), © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors / [CARTO](https://carto.com/attributions)
 - Inspiration: [DCS-SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone) by Ciribob
 
 ---
 
 ## Disclaimer
 
-vARC is a simulation tool for use with Microsoft Flight Simulator. It is not affiliated with, endorsed by, or connected to any real-world military organisation, radio authority, or aviation body. All radio frequencies simulated within vARC are for entertainment and educational purposes only.
+vARC is a simulation tool for use with flight simulators. It is not affiliated with, endorsed by, or connected to any real-world military organisation, radio authority, or aviation body. All radio frequencies simulated within vARC are for entertainment and educational purposes only.
 
 FOR SIMULATION USE ONLY.
