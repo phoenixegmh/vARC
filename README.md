@@ -72,7 +72,9 @@ vARC is intended for military aviation simulation communities, squadron exercise
 
 ### Installation
 
-Download from the [Releases](../../releases) page, then either:
+🌐 **[varcradio.app](https://varcradio.app)** · ⬇️ **[Download](https://varcradio.app/download)**
+
+Download from **[varcradio.app/download](https://varcradio.app/download)**, then either:
 - run **`vARC-Setup-<version>.exe`** (per-user install, no admin prompt), or
 - extract the **ZIP** to a folder you can write to (e.g. `C:\vARC\`, not `Program Files`) and run `vARC.Client.exe`.
 

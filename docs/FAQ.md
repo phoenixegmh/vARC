@@ -50,7 +50,7 @@ vARC keeps the microphone open while connected, so the start of each transmissio
 Someone else is using that callsign. If it's you reconnecting after a dropout from the same PC, vARC replaces your old connection automatically. Otherwise, choose a different callsign.
 
 ### "Please update to v… or later"
-The server needs a newer vARC. Use **CHECK UPDATES**, or download the latest from the [Releases](https://github.com/phoenixegmh/vARC/releases) page.
+The server needs a newer vARC. Use **CHECK UPDATES**, or download the latest from the [download page](https://varcradio.app/download).
 
 ### The update failed
 - vARC restores the previous version if an update fails. Try again, and check **UPDATE LOG**.
