@@ -2,6 +2,14 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.30] — 2026-11
+
+### Aircraft
+- **Voyager** has its own profile (same radios as the A330 MRTT). It has no boom, so no boom interphone.
+
+### Server v1.28
+- **Boom interphone on boom tankers.** The A330 MRTT (KC-30, Phénix), KC-135R/T and KC-46 connect with any receiver in the contact position, with no codes needed.
+
 ## [1.1.0.29] — 2026-11
 
 ### Aircraft

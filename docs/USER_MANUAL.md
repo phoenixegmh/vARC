@@ -216,7 +216,7 @@ These model the KC-135Q ↔ SR-71 radio-silent rendezvous.
   - Only radios in EXT with the **same code and address** hear each other. Normal UHF radios hear nothing, and you hear nothing from normal UHF.
   - Range and terrain are as for UHF. The display shows `Q-12345`.
 - **A/A range.** Aircraft sharing a Q-link code see each other's distance in a purple strip above the user list, e.g. `A/A  CALLSIGN  12.4 NM`.
-- **Boom interphone.** In contact with an aircraft on the same Q-link code (within about 80 m, one 5–100 ft below the other), the strip changes to **BOOM I/C - CALLSIGN**. Talk with the **BOOM INTERPHONE** PTT or by holding the **I/C** button. It's a wired intercom: nobody else hears it, so radio silence is kept. It drops when you disconnect from the boom.
+- **Boom interphone.** It connects when two aircraft are in contact: within about 80 m, with the receiver 5–100 ft below. On the **A330 MRTT (KC-30, Phénix), KC-135R/T and KC-46** it works with any receiver, and needs no codes. On the KC-135Q and SR-71, both aircraft need the same Q-link code. The RAF Voyager has no boom, so it has no boom interphone. When connected, the strip changes to **BOOM I/C - CALLSIGN**. Talk with the **BOOM INTERPHONE** PTT or by holding the **I/C** button. It's a wired intercom: nobody else hears it, so radio silence is kept. It drops when you disconnect from the boom.
 
 ## 14. Crew stations (AWACS, boom operator, RSO)
 
