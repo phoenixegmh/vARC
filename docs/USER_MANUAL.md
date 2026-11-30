@@ -1,6 +1,6 @@
 # vARC User Manual
 
-**virtual Airborne Radio Communications** · Client v1.1.0.25
+**virtual Airborne Radio Communications** · Client v1.1.0.26
 
 > FOR SIMULATION USE ONLY. vARC does not interface with real-world radio systems.
 
@@ -72,7 +72,7 @@ If the release includes the `varc-ingame-panels` folder, copy it into your MSFS 
 Restart MSFS. See [section 16](#16-mini-window-and-msfs-2024-in-game-panels).
 
 ### Updating
-- Click **CHECK UPDATES** at the bottom of the window. vARC checks [varcradio.app](https://varcradio.app) (1.1.0.25 and later). If there's a newer version, click **DOWNLOAD AND UPDATE**. vARC downloads it, checks it isn't corrupted, installs it and restarts. If anything goes wrong, the previous version is restored.
+- Click **CHECK UPDATES** at the bottom of the window. vARC checks [varcradio.app](https://varcradio.app) (1.1.0.26 and later). If there's a newer version, click **DOWNLOAD AND UPDATE**. vARC downloads it, checks it isn't corrupted, installs it and restarts. If anything goes wrong, the previous version is restored.
 - **UPDATE LOG** opens the log of the last update check.
 - The server tells you if your version is too old to connect: *Please update to v1.1.0.24 or later*.
 - **Your settings carry over.** On first start, 1.1 moves your two radios (frequencies, keys, PTT) into the **Generic** aircraft.
