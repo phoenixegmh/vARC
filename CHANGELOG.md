@@ -2,6 +2,12 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.28] — 2026-11
+
+### Aircraft
+- **46 new aircraft profiles** covering NATO types in current service, from fighters to helicopters. Each one has its own radio fit (UHF, VHF FM, HF, SATCOM), and AUTO picks it from the sim's aircraft title.
+- **KC-135R:** COMM2 is now an ARC-210 (UHF + FM). **E-3 / E-7:** UHF 1 adds VHF FM.
+
 ## [1.1.0.27] — 2026-11
 
 ### Updates
