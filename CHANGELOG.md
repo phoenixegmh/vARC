@@ -7,7 +7,7 @@ All notable changes to the vARC client. Server changes that affect users are not
 ### Updates
 - **vARC now updates from [varcradio.app](https://varcradio.app).** CHECK UPDATES reads the website first, with GitHub as a fallback.
 - **MSFS 2024 in-game panels are in the installer and the zip.** The installer finds your Community folder and copies them in. vARC keeps them up to date after each update.
-- **EFB app:** no longer sits under the EFB's status bar (panels 1.7.1).
+- **EFB app:** no longer sits under the EFB's status bar, and Radio 2's TX/RX lights stay inside the radio box (panels 1.7.1).
 
 ## [1.1.0.24] — 2026-11
 
