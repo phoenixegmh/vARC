@@ -2,6 +2,11 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.25] — 2026-11
+
+### Updates
+- **vARC now updates from [varcradio.app](https://varcradio.app).** CHECK UPDATES reads the website first, with GitHub as a fallback.
+
 ## [1.1.0.24] — 2026-11
 
 A major update: everything since 1.0.0.16. **The server now requires 1.1.0.24**, so older versions are asked to update.
