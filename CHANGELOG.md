@@ -2,6 +2,10 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.33] — 2026-12
+
+### In-game panel
+- **The toolbar panel now scales with your screen**, so it's no longer tiny on 4K. It's twice the size at 4K and 1.33× at 1440p, and unchanged at 1080p. New **A- / A+** buttons in the panel header fine-tune the size, which is remembered (panels 1.7.2).
 ## [1.1.0.32] — 2026-12
 
 ### Aircraft
