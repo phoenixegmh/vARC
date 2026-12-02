@@ -6,6 +6,10 @@ All notable changes to the vARC client. Server changes that affect users are not
 
 ### In-game panel
 - **The toolbar panel now scales with your screen**, so it's no longer tiny on 4K. It's twice the size at 4K and 1.33× at 1440p, and unchanged at 1080p. New **A- / A+** buttons in the panel header fine-tune the size, which is remembered (panels 1.7.2).
+## [1.1.0.32] — 2026-12
+
+### Aircraft
+- **Shadow R1 (RAF)** and **MC-12W Liberty (USAF)** profiles. Both are King Air 350-based ISR aircraft, and crew stations get the Mission console.
 
 ## [1.1.0.31] — 2026-12
 
