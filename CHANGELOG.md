@@ -2,6 +2,11 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.31] — 2026-12
+
+### Fixes
+- **Auto-reconnect now works when the server drops without warning.** For example, when the server is restarted from the console rather than with the admin RESTART. vARC retries every 10 seconds for up to 3 minutes. Before, it showed "reconnecting (1/3)" but never retried.
+
 ## [1.1.0.30] — 2026-11
 
 ### Aircraft
