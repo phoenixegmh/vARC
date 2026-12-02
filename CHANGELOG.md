@@ -2,6 +2,11 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.32] — 2026-12
+
+### Aircraft
+- **Shadow R1 (RAF)** and **MC-12W Liberty (USAF)** profiles. Both are King Air 350-based ISR aircraft, and crew stations get the Mission console.
+
 ## [1.1.0.31] — 2026-12
 
 ### Fixes
