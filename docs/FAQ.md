@@ -61,6 +61,16 @@ The server needs a newer vARC. Use **CHECK UPDATES**, or download the latest fro
 - X-Plane needs the XPUIPC plugin.
 - Start vARC after the simulator has loaded a flight, or restart vARC.
 
+### The installer says .NET isn't installed, but I installed it
+vARC needs the **.NET Desktop Runtime** (version 8 or later, **x64**), which is a different download from these:
+- **.NET Framework** (4.x): a different product.
+- **.NET Runtime** or **ASP.NET Core Runtime**: these don't include the desktop part.
+- the **x86** or **Arm64** builds of the Desktop Runtime.
+
+On the [.NET 8 download page](https://dotnet.microsoft.com/download/dotnet/8.0), find **.NET Desktop Runtime** and pick **Windows x64**. Then run the vARC installer again.
+
+If you're sure it's installed, click **Cancel** on the message to install vARC anyway.
+
 ### Does vARC work with VATSIM / vPilot?
 Yes. vARC runs alongside vPilot and doesn't interfere with it. It's a separate network for military radio communications. Civil VHF/ATC stays on VATSIM.
 
