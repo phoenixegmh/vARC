@@ -27,7 +27,7 @@ Work through these in order:
 vARC needs to know where you are. Start your sim (and check **SIM AUTO** shows), or type LAT/LON/ALT. Ground stations type LAT/LON or an MGRS grid.
 
 ### "NO SAT" on my radio
-SATCOM works only between 70°S and 70°N. Change band or wait until you're back in coverage.
+No UHF SATCOM satellite is at least 5° above your horizon. Coverage comes from the real satellite orbits, so near the poles it comes and goes during the day. The radio shows when the next window opens (e.g. "NO SAT - next 14:20Z (2h10)"), and on the live map you can tick **click map for passes** (UHF SATCOM box) and click any location to see its pass times. Change band or wait for the next window.
 
 ### I have the wrong radios / my aircraft isn't recognised
 Hover over the name on the AIRCRAFT bar to see what the sim reported. Pick the right profile in the AIRCRAFT picker (it's remembered), and please report the name shown so it can be added. X-Plane aircraft aren't detected yet; pick the profile by hand.
