@@ -92,8 +92,7 @@ Open **SETTINGS** before your first connection:
 ## 5. Connecting
 
 1. Enter your **CALLSIGN** (1–10 letters and numbers).
-2. Enter the **SERVER PW** if the server has a password.
-3. Click **CONNECT**. The status shows **CONNECTED** once you're in.
+2. Click **CONNECT**. There's no server password. The status shows **CONNECTED** once you're in.
 
 You need a position to transmit: either from the sim, or typed in (section 18). Without one, vARC says *No position* and won't transmit.
 
@@ -305,7 +304,7 @@ Settings, including every aircraft's radio state, are stored in `%APPDATA%\vARC\
 
 ## 21. Admin controls
 
-If you connect with the server's admin password, **KICK** and **BAN** appear next to each user. KICK disconnects the user; BAN also blocks their PC from reconnecting.
+Admins are set by the server operator on the admin dashboard, which ties admin rights to your PC (hardware ID). There's no admin password. If you're an admin, **KICK** and **BAN** appear next to each user, and they appear straight away when you're made admin. KICK disconnects the user; BAN also blocks their PC from reconnecting.
 
 ## 22. Troubleshooting
 

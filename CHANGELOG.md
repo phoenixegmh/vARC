@@ -2,6 +2,12 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.36] — 2026-12
+
+### Connecting
+- **No more server password.** The SERVER PW box is gone: enter your callsign and connect.
+- **Admins are set by the server operator** on the admin dashboard and are tied to your PC (hardware ID), not a password. Admin rights apply straight away, without reconnecting (server 1.32).
+
 ## [1.1.0.35] — 2026-12
 
 ### UHF SATCOM
