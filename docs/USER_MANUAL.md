@@ -164,7 +164,7 @@ All your radios can be on at once. Audio from all of them is mixed into your hea
 |---|---|---|
 | **UHF** | Line of sight from both stations' heights: about 250 nm between two aircraft at FL350, at least 20 nm near the ground. Terrain blocks or degrades it. Static rises towards the edge of range | AM radio: band-limited, squelch break and tail |
 | **HF** | Groundwave to about 120 nm. A **skip zone** from about 150–300 nm with frequent dropouts. Good sky-wave out to about 2500 nm, poorer beyond. No terrain effect | Narrower, with more noise |
-| **SATCOM** | Anywhere, provided both stations are between 70°S and 70°N. Outside that the radio shows **NO SAT** and won't transmit | About 0.25 s delay and a digital sound |
+| **SATCOM** | Anywhere both stations can see a UHF SATCOM satellite (at least 5° above the horizon), using the real satellite orbits. Mid-latitudes are always covered; polar regions get windows during the day. Without a satellite the radio shows **NO SAT** with the next window, and won't transmit | About 0.25 s delay and a digital sound |
 | **VHF-FM** | Line of sight and terrain, as UHF. Manpack to manpack is about 3.5 nm on the ground | Clean until near the edge, then it breaks up |
 
 Terrain uses real elevation data (Copernicus GLO-90), including buildings and trees.

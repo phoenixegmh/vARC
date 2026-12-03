@@ -2,6 +2,13 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.35] — 2026-12
+
+### UHF SATCOM
+- **Real satellite orbits.** UHF SATCOM coverage now comes from the actual UFO, FLTSATCOM and MUOS satellites (orbits from CelesTrak, refreshed twice a day), not a fixed ±70° latitude limit. You have SATCOM whenever a satellite is at least 5° above your horizon. Some older satellites drift in inclined orbits, so polar regions, Antarctica included, get coverage windows during the day.
+- **NO SAT shows the next window**, e.g. "NO SAT - next 14:20Z (2h10)". Older servers still use the ±70° rule.
+- **Live map coverage layer.** The live map shows each satellite's footprint and 24-hour ground track. Click anywhere on the map to see whether it is covered now and the pass times for the next 24 hours (server 1.30).
+
 ## [1.1.0.34] — 2026-12
 
 ### Install
