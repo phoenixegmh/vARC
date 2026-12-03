@@ -2,6 +2,12 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.34] — 2026-12
+
+### Install
+- **The installer finds .NET more reliably.** It now also looks in the .NET install folder, because some ways of installing .NET don't write the registry entry the installer checked. The message also explains exactly which .NET download is needed.
+- **vARC runs on .NET 9 or 10** if .NET 8 isn't installed.
+
 ## [1.1.0.33] — 2026-12
 
 ### In-game panel
