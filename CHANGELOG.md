@@ -2,6 +2,11 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.39] — 2026-12
+
+### Window
+- **The bottom bar is always visible.** The position bar, update banner and status bar (update status, settings) no longer disappear off the bottom with three or more radios. The radio stack scrolls instead, and the users list keeps a few lines.
+
 ## [1.1.0.36] — 2026-12
 
 ### Connecting
