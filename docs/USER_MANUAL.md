@@ -23,13 +23,14 @@
 13. [Q-link, boom interphone and A/A range](#13-q-link-boom-interphone-and-aa-range)
 14. [Crew stations (AWACS, boom operator, RSO)](#14-crew-stations-awacs-boom-operator-rso)
 15. [Ground stations and JTAC](#15-ground-stations-and-jtac)
-16. [Mini window and MSFS 2024 in-game panels](#16-mini-window-and-msfs-2024-in-game-panels)
-17. [Volume and audio](#17-volume-and-audio)
-18. [Position and simulators](#18-position-and-simulators)
-19. [The user list](#19-the-user-list)
-20. [Settings reference](#20-settings-reference)
-21. [Admin controls](#21-admin-controls)
-22. [Troubleshooting](#22-troubleshooting)
+16. [BACN relay (E-11A and EQ-4B)](#16-bacn-relay-e-11a-and-eq-4b)
+17. [Mini window and MSFS 2024 in-game panels](#17-mini-window-and-msfs-2024-in-game-panels)
+18. [Volume and audio](#18-volume-and-audio)
+19. [Position and simulators](#19-position-and-simulators)
+20. [The user list](#20-the-user-list)
+21. [Settings reference](#21-settings-reference)
+22. [Admin controls](#22-admin-controls)
+23. [Troubleshooting](#23-troubleshooting)
 
 ---
 
@@ -69,7 +70,7 @@ If the release includes the `varc-ingame-panels` folder, copy it into your MSFS 
 - **Microsoft Store:** `%LOCALAPPDATA%\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages\Community`
 - **Steam:** `%APPDATA%\Microsoft Flight Simulator 2024\Packages\Community`
 
-Restart MSFS. See [section 16](#16-mini-window-and-msfs-2024-in-game-panels).
+Restart MSFS. See [section 17](#17-mini-window-and-msfs-2024-in-game-panels).
 
 ### Updating
 - Click **CHECK UPDATES** at the bottom of the window. vARC checks [varcradio.app](https://varcradio.app) (1.1.0.27 and later). If there's a newer version, click **DOWNLOAD AND UPDATE**. vARC downloads it, checks it isn't corrupted, installs it and restarts. If anything goes wrong, the previous version is restored.
@@ -94,7 +95,7 @@ Open **SETTINGS** before your first connection:
 1. Enter your **CALLSIGN** (1–10 letters and numbers).
 2. Click **CONNECT**. There's no server password. The status shows **CONNECTED** once you're in.
 
-You need a position to transmit: either from the sim, or typed in (section 18). Without one, vARC says *No position* and won't transmit.
+You need a position to transmit: either from the sim, or typed in (section 19). Without one, vARC says *No position* and won't transmit.
 
 If the connection drops, vARC reconnects by itself. If the server is being restarted, you'll see *Server restarting in 60 s*, and vARC reconnects once it's back.
 
@@ -121,6 +122,7 @@ The **AIRCRAFT** bar above the radios shows which radio fit you have.
 | A330 MRTT | V/UHF 1–2; HF 1–2; SATCOM |
 | F-35 Lightning II | COMM 1 (UHF / FM); COMM 2 (UHF / SAT / FM) |
 | E-3 Sentry, E-7 Wedgetail | Flight-deck UHF ×2 and HF; crew stations get the Mission console (section 14) |
+| E-11A BACN, EQ-4B BACN | V/UHF ×4 (UHF / FM), SATCOM, and HF on the E-11A. Can relay between radios (section 16) |
 | Ground: manpack (JTAC), Ground: vehicle | See section 15 |
 
 Radio fits are being refined and more aircraft will be added. VHF-AM (civil ATC) isn't simulated: use VATSIM for ATC.
@@ -144,7 +146,7 @@ Each radio panel has these controls (some appear only if the radio has the featu
 | **EXT** | Q-link External mode (KC-135Q / SR-71 only; section 13) |
 | **PTT ▶** | On-screen push-to-talk |
 | **TX / RX** | Lights while transmitting / receiving |
-| **VOL ▼ ▲** | Volume 0–11 (section 17) |
+| **VOL ▼ ▲** | Volume 0–11 (section 18) |
 
 **Typing frequencies:**
 
@@ -253,7 +255,32 @@ Pick **Ground: manpack (JTAC)** or **Ground: vehicle** in the AIRCRAFT picker:
 - The server puts you **on the ground** at that point, plus the antenna height. Ground-to-ground range is short: about 3.5 nm manpack to manpack and 4.5 nm vehicle to vehicle. Aircraft hear you much further away.
 - **FM** (30–87.975 MHz) is the SINCGARS single-channel band. It's also on the aircraft radios that cover it (see the table in section 6).
 
-## 16. Mini window and MSFS 2024 in-game panels
+## 16. BACN relay (E-11A and EQ-4B)
+
+The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they hear on one radio and send it out on others. Pick them in the AIRCRAFT picker (there's no MSFS model). Crew stations aboard get the same radios and can run the relay too.
+
+1. Tune the radios you want to use.
+2. Click **RELAY** on the AIRCRAFT bar.
+3. Set up to three **bridges**. For each one, tick **BRIDGE n** to switch it on, pick a mode and tick its radios:
+
+| Mode | What it does |
+|---|---|
+| **TWO-WAY** | Joins two or more nets: anything heard on one ticked radio goes out on all the others, both ways. |
+| **ONE-WAY** | The **SOURCE** radio goes out on the other ticked radios. Nothing goes back. |
+| **EXTEND** | One radio. Stations on its frequency that are too far away or behind terrain to hear the talker, but can hear you, get the talker through you. |
+
+4. Click **OK**. The button shows **RELAY: ON**.
+
+- A bridge follows its radios: retune a radio and the bridge moves with it. Radios that are **OFF** don't relay.
+- The relay must **hear the talker** and listeners must **hear the relay** (line of sight and terrain on UHF and FM; HF and SATCOM as usual). Relayed audio arrives about a tenth of a second late and has the static of both paths.
+- Any band can be bridged to any other: UHF, FM, HF and SATCOM. A ground JTAC on FM can talk to aircraft on UHF, or to anyone in SATCOM coverage.
+- If a frequency is busy near the relay, the relay doesn't transmit on it. Stations near the relay can't transmit on it while the relay is using it.
+- **Cipher passes through.** Only stations with the right key hear encrypted traffic clearly, as usual.
+- **Guard** (243.000) and the intercom are never relayed. Relayed audio is never relayed again.
+- **Bridge my own transmissions too** (on by default): when you talk on one of a bridge's radios, it also goes out on the others.
+- Each radio shows an **RLY** lamp that lights while the relay is retransmitting on it. In the user list the relay shows **RLY** instead of TX. On the live map, relays are marked **RLY** and the **relay coverage** box shows their line-of-sight area. The bridged frequencies aren't shown publicly.
+
+## 17. Mini window and MSFS 2024 in-game panels
 
 - **MINI** opens a small always-on-top window with each radio's frequency, ON/OFF, band, G, P/C, volume and PTT. It also shows the I/C row when there's a crew or boom contact. Its position is remembered.
 - **MSFS 2024 in-game panels** (see section 3 to install):
@@ -261,7 +288,7 @@ Pick **Ground: manpack (JTAC)** or **Ground: vehicle** in the AIRCRAFT picker:
   - Both show your aircraft, all its radios, who's transmitting, and the I/C row, and let you tune, switch, change band, adjust volume and talk.
   - vARC must be running and connected to the same PC's sim.
 
-## 17. Volume and audio
+## 18. Volume and audio
 
 Each radio has its own volume from **0 to 11**:
 
@@ -276,7 +303,7 @@ Each radio has its own volume from **0 to 11**:
 - **Can't hear vARC over the sim or Discord?** Open *Control Panel → Sound → Communications* and select **Do nothing**. Check Discord's *Attenuation* setting too.
 - **Audio effects** (band-pass, noise, squelch, static) can be turned off in Settings.
 
-## 18. Position and simulators
+## 19. Position and simulators
 
 Your position decides who can hear you, and you need one to transmit.
 
@@ -286,11 +313,11 @@ Your position decides who can hear you, and you need one to transmit.
 
 If the sim closes, vARC switches to MANUAL and keeps your last position.
 
-## 19. The user list
+## 20. The user list
 
 **USERS** lists everyone connected and shows who's transmitting. **ADM** marks server administrators. The purple strip above the list shows A/A range, CREW I/C or BOOM I/C when they apply.
 
-## 20. Settings reference
+## 21. Settings reference
 
 | Setting | Notes |
 |---|---|
@@ -302,11 +329,11 @@ If the sim closes, vARC switches to MANUAL and keeps your last position.
 
 Settings, including every aircraft's radio state, are stored in `%APPDATA%\vARC\settings.json`.
 
-## 21. Admin controls
+## 22. Admin controls
 
 Admins are set by the server operator on the admin dashboard, which ties admin rights to your PC (hardware ID). There's no admin password. If you're an admin, **KICK** and **BAN** appear next to each user, and they appear straight away when you're made admin. KICK disconnects the user; BAN also blocks their PC from reconnecting.
 
-## 22. Troubleshooting
+## 23. Troubleshooting
 
 See the [FAQ](FAQ.md). To report a bug, use [GitHub Issues](https://github.com/phoenixegmh/vARC/issues) and include:
 - your vARC version (title bar)
