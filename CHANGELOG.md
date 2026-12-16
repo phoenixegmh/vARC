@@ -2,6 +2,17 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.40] — 2026-12
+
+### BACN relay
+- **New E-11A BACN and EQ-4B BACN profiles** that can relay between their radios. Click **RELAY** on the AIRCRAFT bar to set up to three bridges (server 1.34):
+  - **TWO-WAY** joins two or more nets, in both directions.
+  - **ONE-WAY** sends one source radio out on the others.
+  - **EXTEND** passes a frequency on to stations that are too far away or behind terrain to hear the talker, but can hear the relay.
+- Any band can be bridged to any other (UHF, FM, HF, SATCOM). The relay has to hear the talker and listeners have to hear the relay. Relayed audio arrives about 0.1 s late, with the static of both paths. Cipher passes through, so only key holders hear it clearly. Guard is never relayed.
+- An **RLY** lamp on each radio (main window, mini window and in-game panels) lights while the relay is retransmitting on it. The user list shows the relay as **RLY**.
+- The live map marks relays **RLY**, and its **relay coverage** box shows their line-of-sight area. The bridged frequencies aren't shown.
+
 ## [1.1.0.39] — 2026-12
 
 ### Window
