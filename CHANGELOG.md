@@ -17,8 +17,10 @@ All notable changes to the vARC client. Server changes that affect users are not
 - **vARC keys for the Elgato Stream Deck** (Stream Deck app 6.5 or later):
   - **PTT** per radio (hold), lit for TX / RX / RLY
   - **Radio status** (band, frequency or channel; a press switches ON/OFF, MAN/CH mode, band, guard or P/C: your choice per key)
-  - **Channel / frequency step**
+  - **Channel / frequency step** (channel, coarse MHz or fine kHz)
   - **Volume step**
+  - **Go to channel / frequency** (a page of these works like a channel grid)
+  - **Guard**, **Plain / Cipher**, **MAN / CH mode**, **Band** and **Crypto fill** (F1–F6) keys per radio
   - **Relay** (BACN: all bridges off / back on)
   - **Intercom PTT**
 - The installer offers to add them at the end, or double-click `StreamDeck\vARC.streamDeckPlugin` in the vARC folder. vARC talks to them over a local-only link on this PC.

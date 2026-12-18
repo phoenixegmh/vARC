@@ -293,11 +293,15 @@ The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they he
 |---|---|
 | **PTT** | Hold to transmit on that radio. Shows its frequency or channel, lit amber on TX, green on RX and cyan on RLY. |
 | **Radio status** | Band and frequency or channel, and TX / RX / RLY. Pick what a press does in the key's **On press** setting: radio ON / OFF (default), MAN / CH mode, next band, guard ON / OFF, or plain / cipher. The bottom line shows that setting's state. |
-| **Channel / frequency step** | Up or down: steps the channel in CH mode, or the frequency in MAN mode. |
+| **Channel / frequency step** | Up or down. **Step**: Auto (channel in CH mode, MHz in MAN mode), Channel, Frequency coarse (MHz) or Frequency fine (kHz). |
+| **Go to channel / frequency** | Tunes the radio straight to a channel (switches to CH) or a frequency on a band (switches to MAN and that band). Lit amber while the radio is on it, so a page of these works like a channel grid. |
+| **Guard**, **Plain / Cipher**, **MAN / CH mode**, **Band** | One key each for a radio: guard ON / OFF, P / C, manual or channel mode, and next band. The bottom line shows the current state. (The same as Radio status with that On press setting.) |
+| **Crypto fill** | Shows the radio's fill (F1–F6) with KEY OK, CIPHER or **NO KEY**. **Next** steps through F1–F6; a fixed F1–F6 selects that fill and lights while it's selected. |
 | **Volume step** | Up or down one volume step. Shows the volume. |
 | **Relay (BACN)** | RELAY ON or OFF on the E-11A / EQ-4B. Press to switch all bridges off, or back on to the ones that were on. |
 | **Intercom PTT** | Hold to talk on the crew intercom or boom interphone. |
 
+  - A suggested layout: a home page with each radio's PTT and volume, then a page per radio (Stream Deck pages or folders) with its status, step, go-to, mode, band, guard, P / C and fill keys.
   - vARC must be running on the same PC. Keys show **vARC NOT RUNNING** until it is. The link is local only: nothing on the network can reach it.
   - After a vARC update that changes the keys, the changelog says so; double-click the plugin file again to update them.
 
