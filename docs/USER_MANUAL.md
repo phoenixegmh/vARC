@@ -299,6 +299,12 @@ The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they he
 | **Crypto fill** | Shows the radio's fill (F1–F6) with KEY OK, CIPHER or **NO KEY**. **Next** steps through F1–F6; a fixed F1–F6 selects that fill and lights while it's selected. |
 | **Volume step** | Up or down one volume step. Shows the volume. |
 | **Relay (BACN)** | RELAY ON or OFF on the E-11A / EQ-4B. Press to switch all bridges off, or back on to the ones that were on. |
+| **Relay bridge** | One bridge (1–3, as in the RELAY window): its radios (`1<>3` two-way, `2>4` one-way, `EXT 1`) and ON / OFF, lit cyan while it's relaying. Press to switch it on or off. A bridge that isn't set up shows SET UP and a press opens the RELAY window. |
+| **Bridge mode** | TWO-WAY, ONE-WAY or EXTEND. Press for the next mode. Going to EXTEND keeps the source radio only; going back to TWO-WAY restores the radios it had. |
+| **One-way direction** | A one-way bridge's source and targets (`2>4`). Press to make the next radio the source. |
+| **Bridge preset** | Sets a bridge to fixed radios and mode (chosen in the key's settings) and switches it on. Lit cyan while the bridge is set that way. |
+| **Relay activity** | Who is being relayed right now, the frequency heard on (top) and the one sent out on (bottom). Display only. |
+| **Relay setup** | Opens vARC's RELAY window. |
 | **Intercom PTT** | Hold to talk on the crew intercom or boom interphone. |
 
   - A suggested layout: a home page with each radio's PTT and volume, then a page per radio (Stream Deck pages or folders) with its status, step, go-to, mode, band, guard, P / C and fill keys.

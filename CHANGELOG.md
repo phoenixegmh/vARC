@@ -22,6 +22,7 @@ All notable changes to the vARC client. Server changes that affect users are not
   - **Go to channel / frequency** (a page of these works like a channel grid)
   - **Guard**, **Plain / Cipher**, **MAN / CH mode**, **Band** and **Crypto fill** (F1–F6) keys per radio
   - **Relay** (BACN: all bridges off / back on)
+  - **BACN keys**: per bridge on/off, bridge mode, one-way direction, bridge presets, relay activity (who's being relayed, on which frequencies) and relay setup
   - **Intercom PTT**
   - **Ready-made vARC profile** for Stream Deck Mobile (15 keys): a home page with PTT and volume for radios 1–4, relay and intercom, then a page per radio. Stream Deck offers it the first time the plugin starts.
 - The installer offers to add them at the end, or double-click `StreamDeck\vARC.streamDeckPlugin` in the vARC folder. vARC talks to them over a local-only link on this PC.
