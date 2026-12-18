@@ -308,7 +308,7 @@ The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they he
 | **Intercom PTT** | Hold to talk on the crew intercom or boom interphone. |
 
   - A suggested layout: a home page with each radio's PTT and volume, then a page per radio (Stream Deck pages or folders) with its status, step, go-to, mode, band, guard, P / C and fill keys.
-  - **Ready-made profile** (Stream Deck Mobile, 15 keys): the first time the vARC plugin starts, Stream Deck offers to install a **vARC** profile laid out that way (page 1: PTT and volume up/down for radios 1–4, relay and intercom; pages 2–5: radios 1–4). Swipe between pages. You can edit it like any other profile.
+  - **Ready-made profile** (Stream Deck Mobile, 15 keys): the first time the vARC plugin starts, Stream Deck offers to install a **vARC** profile laid out that way: page 1 has PTT and volume up / down for radios 1–4 and Relay; pages 2–5 have radios 1–4 (ON/OFF, guard, P / C, mode, band, coarse / fine / channel steps and fill); page 6 is BACN (bridges 1–3 with their mode and direction keys, relay activity, relay setup and Relay). The **<** and **>** keys change page. You can edit it like any other profile; when a vARC update brings a new version of it, Stream Deck offers it once more.
   - vARC must be running on the same PC. Keys show **vARC NOT RUNNING** until it is. The link is local only: nothing on the network can reach it.
   - After a vARC update that changes the keys, the changelog says so; double-click the plugin file again to update them.
 
