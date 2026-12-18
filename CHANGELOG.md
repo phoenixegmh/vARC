@@ -13,6 +13,16 @@ All notable changes to the vARC client. Server changes that affect users are not
 - An **RLY** lamp on each radio (main window, mini window and in-game panels) lights while the relay is retransmitting on it. The user list shows the relay as **RLY**.
 - The live map marks relays **RLY**, and its **relay coverage** box shows their line-of-sight area. The bridged frequencies aren't shown.
 
+### Stream Deck
+- **vARC keys for the Elgato Stream Deck** (Stream Deck app 6.5 or later):
+  - **PTT** per radio (hold), lit for TX / RX / RLY
+  - **Radio status** (band, frequency or channel; press for ON/OFF)
+  - **Channel / frequency step**
+  - **Volume step**
+  - **Relay** (BACN: all bridges off / back on)
+  - **Intercom PTT**
+- The installer offers to add them at the end, or double-click `StreamDeck\vARC.streamDeckPlugin` in the vARC folder. vARC talks to them over a local-only link on this PC.
+
 ## [1.1.0.39] — 2026-12
 
 ### Window

@@ -24,7 +24,7 @@
 14. [Crew stations (AWACS, boom operator, RSO)](#14-crew-stations-awacs-boom-operator-rso)
 15. [Ground stations and JTAC](#15-ground-stations-and-jtac)
 16. [BACN relay (E-11A and EQ-4B)](#16-bacn-relay-e-11a-and-eq-4b)
-17. [Mini window and MSFS 2024 in-game panels](#17-mini-window-and-msfs-2024-in-game-panels)
+17. [Mini window, in-game panels and Stream Deck](#17-mini-window-in-game-panels-and-stream-deck)
 18. [Volume and audio](#18-volume-and-audio)
 19. [Position and simulators](#19-position-and-simulators)
 20. [The user list](#20-the-user-list)
@@ -70,7 +70,7 @@ If the release includes the `varc-ingame-panels` folder, copy it into your MSFS 
 - **Microsoft Store:** `%LOCALAPPDATA%\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages\Community`
 - **Steam:** `%APPDATA%\Microsoft Flight Simulator 2024\Packages\Community`
 
-Restart MSFS. See [section 17](#17-mini-window-and-msfs-2024-in-game-panels).
+Restart MSFS. See [section 17](#17-mini-window-in-game-panels-and-stream-deck).
 
 ### Updating
 - Click **CHECK UPDATES** at the bottom of the window. vARC checks [varcradio.app](https://varcradio.app) (1.1.0.27 and later). If there's a newer version, click **DOWNLOAD AND UPDATE**. vARC downloads it, checks it isn't corrupted, installs it and restarts. If anything goes wrong, the previous version is restored.
@@ -280,13 +280,26 @@ The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they he
 - **Bridge my own transmissions too** (on by default): when you talk on one of a bridge's radios, it also goes out on the others.
 - Each radio shows an **RLY** lamp that lights while the relay is retransmitting on it. In the user list the relay shows **RLY** instead of TX. On the live map, relays are marked **RLY** and the **relay coverage** box shows their line-of-sight area. The bridged frequencies aren't shown publicly.
 
-## 17. Mini window and MSFS 2024 in-game panels
+## 17. Mini window, in-game panels and Stream Deck
 
 - **MINI** opens a small always-on-top window with each radio's frequency, ON/OFF, band, G, P/C, volume and PTT. It also shows the I/C row when there's a crew or boom contact. Its position is remembered.
 - **MSFS 2024 in-game panels** (see section 3 to install):
   - The **vARC** app in the EFB tablet, and a **vARC** panel in the toolbar.
   - Both show your aircraft, all its radios, who's transmitting, and the I/C row, and let you tune, switch, change band, adjust volume and talk.
   - vARC must be running and connected to the same PC's sim.
+- **Elgato Stream Deck** (Stream Deck app 6.5 or later). To add the vARC keys, tick **Add the vARC keys to Stream Deck** at the end of the installer, or double-click `StreamDeck\vARC.streamDeckPlugin` in the vARC folder. Then drag keys from the **vARC** category onto your deck, and pick the radio (1 is the top radio) in the key's settings:
+
+| Key | What it does |
+|---|---|
+| **PTT** | Hold to transmit on that radio. Shows its frequency or channel, lit amber on TX, green on RX and cyan on RLY. |
+| **Radio status** | Band and frequency or channel (with the channel name), and TX / RX / RLY. Press to switch the radio ON or OFF. |
+| **Channel / frequency step** | Up or down: steps the channel in CH mode, or the frequency in MAN mode. |
+| **Volume step** | Up or down one volume step. Shows the volume. |
+| **Relay (BACN)** | RELAY ON or OFF on the E-11A / EQ-4B. Press to switch all bridges off, or back on to the ones that were on. |
+| **Intercom PTT** | Hold to talk on the crew intercom or boom interphone. |
+
+  - vARC must be running on the same PC. Keys show **vARC NOT RUNNING** until it is. The link is local only: nothing on the network can reach it.
+  - After a vARC update that changes the keys, the changelog says so; double-click the plugin file again to update them.
 
 ## 18. Volume and audio
 
