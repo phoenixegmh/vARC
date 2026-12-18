@@ -292,7 +292,7 @@ The **E-11A BACN** and **EQ-4B BACN** profiles can relay: they take what they he
 | Key | What it does |
 |---|---|
 | **PTT** | Hold to transmit on that radio. Shows its frequency or channel, lit amber on TX, green on RX and cyan on RLY. |
-| **Radio status** | Band and frequency or channel (with the channel name), and TX / RX / RLY. Press to switch the radio ON or OFF. |
+| **Radio status** | Band and frequency or channel, and TX / RX / RLY. Pick what a press does in the key's **On press** setting: radio ON / OFF (default), MAN / CH mode, next band, guard ON / OFF, or plain / cipher. The bottom line shows that setting's state. |
 | **Channel / frequency step** | Up or down: steps the channel in CH mode, or the frequency in MAN mode. |
 | **Volume step** | Up or down one volume step. Shows the volume. |
 | **Relay (BACN)** | RELAY ON or OFF on the E-11A / EQ-4B. Press to switch all bridges off, or back on to the ones that were on. |
