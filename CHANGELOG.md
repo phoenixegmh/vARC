@@ -2,6 +2,31 @@
 
 All notable changes to the vARC client. Server changes that affect users are noted too.
 
+## [1.1.0.40] — 2026-12
+
+### BACN relay
+- **New E-11A BACN and EQ-4B BACN profiles** that can relay between their radios. Click **RELAY** on the AIRCRAFT bar to set up to three bridges (server 1.34):
+  - **TWO-WAY** joins two or more nets, in both directions.
+  - **ONE-WAY** sends one source radio out on the others.
+  - **EXTEND** passes a frequency on to stations that are too far away or behind terrain to hear the talker, but can hear the relay.
+- Any band can be bridged to any other (UHF, FM, HF, SATCOM). The relay has to hear the talker and listeners have to hear the relay. Relayed audio arrives about 0.1 s late, with the static of both paths. Cipher passes through, so only key holders hear it clearly. Guard is never relayed.
+- An **RLY** lamp on each radio (main window, mini window and in-game panels) lights while the relay is retransmitting on it. The user list shows the relay as **RLY**.
+- The live map marks relays **RLY**, and its **relay coverage** box shows their line-of-sight area. The bridged frequencies aren't shown.
+
+### Stream Deck
+- **vARC keys for the Elgato Stream Deck** (Stream Deck app 6.5 or later):
+  - **PTT** per radio (hold), lit for TX / RX / RLY
+  - **Radio status** (band, frequency or channel; a press switches ON/OFF, MAN/CH mode, band, guard or P/C: your choice per key)
+  - **Channel / frequency step** (channel, coarse MHz or fine kHz)
+  - **Volume step**
+  - **Go to channel / frequency** (a page of these works like a channel grid)
+  - **Guard**, **Plain / Cipher**, **MAN / CH mode**, **Band** and **Crypto fill** (F1–F6) keys per radio
+  - **Relay** (BACN: all bridges off / back on)
+  - **BACN keys**: per bridge on/off, bridge mode, one-way direction, bridge presets, relay activity (who's being relayed, on which frequencies) and relay setup
+  - **Intercom PTT**
+  - **Ready-made vARC profile** for Stream Deck Mobile (15 keys): a home page with PTT and volume for radios 1–4 and relay, a page per radio and a BACN page. Stream Deck offers it the first time the plugin starts.
+- The installer offers to add them at the end, or double-click `StreamDeck\vARC.streamDeckPlugin` in the vARC folder. vARC talks to them over a local-only link on this PC.
+
 ## [1.1.0.39] — 2026-12
 
 ### Window
